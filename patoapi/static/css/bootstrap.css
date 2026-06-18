@@ -1,0 +1,48 @@
+/*!
+ * Bootstrap v4.3.1 (https://getbootstrap.com/)
+ * Customizado harmoniosamente para o Site de Patos 🦆
+ */
+:root {
+  /* Paleta Base: Patos, Lagos e Natureza */
+  --pato-verde: #3A5F25;       /* Verde Marreco Principal */
+  --pato-verde-claro: #5B8C3F; /* Verde Grama */
+  --pato-laranja: #E07A1D;     /* Laranja Bico de Pato */
+  --pato-laranja-claro: #F4A261;
+  --pato-creme: #F6F1E7;       /* Fundo suave e quentinho */
+  --pato-escuro: #3E2C1C;      /* Marrom Terra para textos e rodapé */
+
+  /* Mapeamento para o motor do Bootstrap */
+  --blue: var(--pato-verde);
+  --indigo: #6610f2;
+  --purple: #6f42c1;
+  --pink: #e83e8c;
+  --red: #dc3545;
+  --orange: var(--pato-laranja);
+  --yellow: #FFC107;
+  --green: var(--pato-verde-claro);
+  --teal: #20c997;
+  --cyan: #00838F; /* Azul lago */
+  --white: #fff;
+  --gray: #6c757d;
+  --gray-dark: #343a40;
+
+  --primary: var(--pato-verde);
+  --secondary: var(--pato-escuro);
+  --success: var(--pato-verde-claro);
+  --info: #00838F;
+  --warning: var(--pato-laranja);
+  --danger: #dc3545;
+  --light: #fffaf3;
+  --dark: var(--pato-escuro);
+
+  --breakpoint-xs: 0;
+  --breakpoint-sm: 576px;
+  --breakpoint-md: 768px;
+  --breakpoint-lg: 992px;
+  --breakpoint-xl: 1200px;
+
+  --font-family-sans-serif: 'Poppins', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-family-monospace: SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+/* ... O restante do seu Bootstrap original continua exatamente igual abaixo daqui ... */

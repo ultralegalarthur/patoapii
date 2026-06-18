@@ -1,0 +1,136 @@
+/* ==========================================================================
+   CSS 1: AJUSTES DE MÍDIA & RESPONSIVIDADE OTIMIZADA
+   ========================================================================== */
+
+/* Elementos de Imagem e Legenda */
+.img-sidi {
+  width: 500px;
+  max-width: 100%;
+  border-radius: 20px; /* Cantos mais suaves e amigáveis */
+  box-shadow: 0 10px 25px rgba(62, 44, 28, 0.12); /* Sombra baseada no marrom do site */
+  transition: all 0.3s ease-in-out;
+}
+
+.img-sidi:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(62, 44, 28, 0.2);
+}
+
+figure {
+  display: block;
+  text-align: center;
+  margin: 20px auto;
+}
+
+figcaption {
+  color: #6c757d;
+  font-style: italic;
+  padding: 10px;
+  font-size: 0.95rem;
+}
+
+/* Responsividade Global */
+@media (max-width: 1120px) {
+  .slider_section .carousel_btn-container {
+    bottom: 0;
+  }
+}
+
+@media (max-width: 992px) {
+  .navbar-nav {
+    align-items: center;
+  }
+
+  .custom_nav-container .navbar-nav .nav-item .nav-link {
+    margin: 15px 30px;
+  }
+
+  .custom_nav-container .navbar-nav .nav-item .nav-link::before {
+    display: none; /* Remove a bolinha no menu mobile para limpar o visual */
+  }
+
+  .achieve_section .achieve_container {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .info_section .info_container {
+    width: 100%;
+  }
+
+  .footer_section p {
+    width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero_area {
+    height: auto;
+    padding-bottom: 60px;
+  }
+
+  .slider_section {
+    padding-top: 60px;
+  }
+
+  .slider_section .detail_box {
+    text-align: center;
+    margin-bottom: 35px;
+    padding: 0 15px;
+  }
+
+  .about_section .box .img-box {
+    width: 100%;
+    margin-bottom: 30px;
+  }
+
+  .portfolio_section .portfolio_container {
+    flex-direction: column;
+  }
+
+  .contact_section .bg-img1 {
+    width: 75px;
+    position: absolute;
+    top: 0;
+    right: 0;
+  }
+
+  .client_section .col-md-3 {
+    justify-content: center;
+  }
+
+  .client_section .detail-box {
+    margin-bottom: 35px;
+  }
+
+  .client_section .row {
+    flex-wrap: wrap-reverse;
+  }
+
+  .img-sidi {
+    width: 100%;
+  }
+}
+
+@media (max-width: 576px) {
+  .heading_container h2::before {
+    top: -15px;
+    right: 50%;
+    transform: translate(50%, -50%);
+  }
+
+  .client_section .detail-box {
+    margin-left: 0;
+    margin-right: 0;
+  }
+}
+
+@media (max-width: 420px) {
+  .slider_section .detail_box h1 {
+    font-size: 2.2rem;
+  }
+
+  .portfolio_section .portfolio_container .box-2-btm {
+    flex-direction: column;
+  }
+}
